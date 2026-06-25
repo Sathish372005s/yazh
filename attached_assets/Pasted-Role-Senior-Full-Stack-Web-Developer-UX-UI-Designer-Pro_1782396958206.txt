@@ -1,0 +1,47 @@
+Role: Senior Full-Stack Web Developer & UX/UI Designer
+
+Project Goal: Build a high-converting, premium responsive website for "YAZH DECORS", a professional door and plywood retail/wholesale business based in Madurai, India. The brand is known for supplying premium, high-durability, and water-proof interior and exterior door solutions.
+
+Brand Identity & Aesthetics:
+- Business Name: YAZH DECORS
+- Location Context: Madurai, Tamil Nadu, India.
+- Slogans / Key Highlights: "வித விதமான டிசைன்கள்" (Variety of Designs), "வண்ணமயமான கதவுகள்" (Colorful Doors), "100% Water Proof".
+- Color Palette: Rich natural wood tones (teak, amber, deep mahogany) paired with premium accents (gold or brass highlights) and clean corporate neutrals (slate gray, off-white background) to evoke safety, quality, and luxury.
+- Typography: Clean, bold, architectural sans-serif for headers (e.g., Montserrat or Inter); highly readable body font. Support for clear Tamil translation toggles where applicable.
+
+Core Navigation & Structural Architecture:
+
+1. HERO SECTION (Above the fold):
+   - Visually striking, premium hero image showcasing an elegant Teak wood carved main entrance door or high-end modern door interiors.
+   - Headline: "Furnish Your Home With Style, Security & Comfort" / "மதுரையின் சிறந்த கதவுகள் மற்றும் பிளைவுட் நிறுவனம்"
+   - Sub-headline: "Premium Solid Wood Doors, 100% Waterproof PVC/WPC Doors, and High-Grade Plywood for Everyday Luxury."
+   - Primary Call to Actions (CTAs): "Explore Collections" & "Get Direct WhatsApp Quote".
+
+2. CORE CATEGORY SHOWCASE (Interactive Grid/Cards with Filters):
+   Organize the product catalog into clean, filterable dynamic tabs or cards containing item details, specifications, and a "Request Price" button:
+   - Category A: Wooden & Entrance Doors (Solid Teak Wood Doors, Padauk Wood, Carved Decorative Main Doors, Elegant Bedroom Doors, Flush Doors)
+   - Category B: Modern & Waterproof Doors (WPC UV-Pattern Series 1-38, WPC Texture Doors, Digital Printed WPC Doors, Solid PVC Bathroom Doors)
+   - Category C: Frames & Accessories (Teak Wood Frames, WPC Waterproof Door Frames, Custom Wooden Frames)
+   - Category D: Commercial Boards & Plywood (BWP Grade Waterproof Plywood, Greenply/Centuryply Shuttering Plywood, Premium Plain MDF Boards)
+
+3. WHY CHOOSE YAZH DECORS? (Value Props with Icons):
+   - 100% Waterproof Guarantee (Crucial for PVC/WPC ranges)
+   - Premium Timber Selection (Authentic Malaysian Teak, Padauk, and Solid Woods)
+   - Massive Inventory & Quick Local Delivery
+   - Wholesale Pricing with Uncompromised Structural Warranty
+
+4. REASSURANCE & TRUST SECTION:
+   - Business operational facts since 2022.
+   - Mention official GST Compliant billing (GST State Code: 33).
+   - Display a verified 5-star customer review panel showcasing elite service, polite staff behavior, and highly satisfying custom fabrication works.
+
+5. FOOTER & LOCAL CONTACT HUBS:
+   - Location 1: No - 39 Opp. Krishnan Kovil, North Masi Street, Madurai - 625001.
+   - Clear click-to-call mobile buttons (+91 87785 48146, +91 97897 73211).
+   - Embedded interactive Google Map to ensure seamless local navigation for Madurai walk-ins.
+   - Quick WhatsApp Floating Icon tracking clicks straight to active sales reps.
+
+Technical Requirements:
+- Complete mobile responsiveness with lightning-fast performance optimizations for image-heavy asset rendering.
+- Code Structure: Clean, semantic HTML5/TailwindCSS if building a static site, or a component-based structure using React/Next.js. Include interactive filtering logic using simple vanilla JavaScript or state hooks.
+- UX Feature: Each door card should have a "Get Custom Quote on WhatsApp" button that pre-fills a message like: "Hi Yazh Decors, I am interested in your [Insert Product Name Here] door. Please send me the price details."

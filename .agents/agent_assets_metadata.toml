@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "IJKPbHYXskO6hd-ktNxmx"
+uri = "file://artifacts/yazh-decors/public/hero-bg.png"
+type = "image"
+title = "Hero teak wood entrance door"
+
+[[generated]]
+id = "98rPC81OX2gPEg1Otr5pv"
+uri = "file://artifacts/yazh-decors/public/product-teak-door.png"
+type = "image"
+title = "Solid Teak Wood Door"
+
+[[generated]]
+id = "-mHuzLVeVwMJEBdolQqvv"
+uri = "file://artifacts/yazh-decors/public/product-wpc-door.png"
+type = "image"
+title = "Modern WPC waterproof door"
+
+[[generated]]
+id = "lvk-RW8WMHNNTQ24yCddJ"
+uri = "file://artifacts/yazh-decors/public/product-carved-door.png"
+type = "image"
+title = "Carved decorative main door"
+
+[[generated]]
+id = "f7MeyUzeHhjFOtSgt4wmL"
+uri = "file://artifacts/yazh-decors/public/product-plywood.png"
+type = "image"
+title = "Stack of plywood boards"
+
+[[generated]]
+id = "bm65HzjlIW-HsVk-D4C8M"
+uri = "file://artifacts/yazh-decors/public/product-frame.png"
+type = "image"
+title = "Wooden door frame"
