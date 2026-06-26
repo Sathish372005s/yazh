@@ -37,7 +37,7 @@ Core Navigation & Structural Architecture:
 
 5. FOOTER & LOCAL CONTACT HUBS:
    - Location 1: No - 39 Opp. Krishnan Kovil, North Masi Street, Madurai - 625001.
-   - Clear click-to-call mobile buttons (+91 87785 48146, +91 97897 73211).
+   - Clear click-to-call mobile buttons (+91 87785 48146, +91 908711132).
    - Embedded interactive Google Map to ensure seamless local navigation for Madurai walk-ins.
    - Quick WhatsApp Floating Icon tracking clicks straight to active sales reps.
 
