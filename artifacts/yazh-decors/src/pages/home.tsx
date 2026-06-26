@@ -394,9 +394,9 @@ const ContactFooter = () => {
                 <Phone className="w-5 h-5" />
                 <span>+91 87785 48146</span>
               </a>
-              <a href="tel:+919789773211" className="flex items-center gap-3 text-background/80 hover:text-primary transition-colors">
+              <a href="tel:+919087111321" className="flex items-center gap-3 text-background/80 hover:text-primary transition-colors">
                 <Phone className="w-5 h-5" />
-                <span>+91 97897 73211</span>
+                <span>+91 90871 11321</span>
               </a>
               <div className="flex items-start gap-3 text-background/80">
                 <MapPin className="w-5 h-5 shrink-0 mt-1" />
