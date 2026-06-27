@@ -1,6 +1,6 @@
 import { useState, useEffect, createContext, useContext } from "react";
 import { motion, AnimatePresence } from "framer-motion";
-import { Menu, X, Droplets, Trees, Truck, BadgeCheck, Star, Phone, MapPin, MessageCircle } from "lucide-react";
+import { Menu, X, Droplets, Trees, Truck, BadgeCheck, Star, Phone, MapPin, MessageCircle, Mail } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
 import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
@@ -154,8 +154,9 @@ const Navbar = () => {
   return (
     <nav className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${scrolled ? "bg-background/95 backdrop-blur-md shadow-sm py-3" : "bg-transparent py-5"}`}>
       <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
-        <a href="#home" className="text-2xl font-bold font-heading text-primary flex items-center gap-2">
-          YAZH DECORS
+        <a href="#home" className="flex items-center gap-3">
+          <img src="/yazh-logo.jpg" alt="YAZH DECORS Logo" className="w-10 h-10 rounded-full object-cover border border-primary/30" />
+          <span className="text-2xl font-bold font-heading text-primary">YAZH DECORS</span>
         </a>
 
         <div className="hidden md:flex items-center gap-6">
@@ -422,20 +423,37 @@ const ContactFooter = () => {
       <div className="container mx-auto px-4 md:px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mb-16">
           <div>
-            <h2 className="text-2xl font-bold font-heading mb-6 text-primary">YAZH DECORS</h2>
+            <div className="flex items-center gap-3 mb-6">
+              <img src="/yazh-logo.jpg" alt="YAZH DECORS Logo" className="w-12 h-12 rounded-full object-cover border border-primary/40" />
+              <h2 className="text-2xl font-bold font-heading text-primary">YAZH DECORS</h2>
+            </div>
             <p className="text-background/70 mb-8 max-w-sm">{t(T.footer.tagline, lang)}</p>
             <div className="space-y-4">
               <a href="tel:+918778548146" className="flex items-center gap-3 text-background/80 hover:text-primary transition-colors" data-testid="link-phone-1">
-                <Phone className="w-5 h-5" />
+                <Phone className="w-5 h-5 shrink-0" />
                 <span>+91 87785 48146</span>
               </a>
               <a href="tel:+919087111321" className="flex items-center gap-3 text-background/80 hover:text-primary transition-colors" data-testid="link-phone-2">
-                <Phone className="w-5 h-5" />
+                <Phone className="w-5 h-5 shrink-0" />
                 <span>+91 90871 11321</span>
+              </a>
+              <a href="mailto:yazhdecors22@gmail.com" className="flex items-center gap-3 text-background/80 hover:text-primary transition-colors" data-testid="link-email">
+                <Mail className="w-5 h-5 shrink-0" />
+                <span>yazhdecors22@gmail.com</span>
               </a>
               <div className="flex items-start gap-3 text-background/80">
                 <MapPin className="w-5 h-5 shrink-0 mt-1" />
-                <span>No.39, Opp. Krishnan Kovil,<br />North Masi Street,<br />Madurai - 625001</span>
+                <div>
+                  <p className="text-xs font-semibold text-primary mb-1">HEAD OFFICE</p>
+                  <span>No.39, Opp. Krishnan Kovil,<br />North Masi Street,<br />Madurai - 625001</span>
+                </div>
+              </div>
+              <div className="flex items-start gap-3 text-background/80">
+                <MapPin className="w-5 h-5 shrink-0 mt-1" />
+                <div>
+                  <p className="text-xs font-semibold text-primary mb-1">BRANCH OFFICE</p>
+                  <span>No. 13/122/525, 12th Main Street,<br />Paravai, Madurai - 625402</span>
+                </div>
               </div>
             </div>
           </div>
@@ -452,7 +470,7 @@ const ContactFooter = () => {
 
           <div className="h-64 rounded-2xl overflow-hidden bg-white/5 relative">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3930.134267433852!2d78.1186713!3d9.9227653!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b00c582b1189633%3A0x1d582f3484f3ab66!2sNorth%20Masi%20Street%2C%20Madurai%2C%20Tamil%20Nadu%20625001!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+              src="https://maps.google.com/maps?q=No+39+North+Masi+Street+Madurai+625001+Yazh+Decors&output=embed"
               width="100%"
               height="100%"
               style={{ border: 0 }}
@@ -468,7 +486,7 @@ const ContactFooter = () => {
         <div className="border-t border-background/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
           <p className="text-background/50 text-sm">{t(T.footer.copy, lang)}</p>
           <div className="flex gap-4 text-sm text-background/50">
-            <span>GST: 33</span>
+            <span>GSTIN: 33ADFY1236F1ZI</span>
           </div>
         </div>
       </div>
